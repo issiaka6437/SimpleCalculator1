@@ -5,68 +5,6 @@ public class Main {
 
 
     {
-//        Scanner scannerObject = new Scanner(System.in);
-//
-//        System.out.println("Arithmetic Calculator");
-//        System.out.println("------------------------");
-//
-//
-//        while (true){
-//            System.out.println("Addition +");
-//            System.out.println("Subtraction -");
-//            System.out.println("Multiplication *");
-//            System.out.println("Division /");
-//            System.out.println("Exiting Calculator, Good Bye!");
-//
-//
-//            System.out.println("Choose the Operatoration");
-//            int choice = scannerObject.nextInt();
-//
-//            if (choice==5){
-//                System.out.println("Exiting the Calculator");
-//                break;
-//            }
-//
-//            System.out.println("Enter the first number");
-//            double num1 = scannerObject.nextDouble();
-//
-//            System.out.println("Enter the second number");
-//            double num2 = scannerObject.nextDouble();
-//
-//            switch (choice){
-//                case 1:
-//                    System.out.println("Your Result: " + (num1 + num2));
-//                    break;
-//                case 2:
-//                    System.out.println("Your Result: " + (num1-num2));
-//                    break;
-//                case 3:
-//                    System.out.println("Your Result: " + (num1*num2));
-//                    break;
-//                case 4:
-//                    System.out.println("Your Result: " + (num1/num2));
-//                    break;
-//
-//            }if (num2!=0){
-//                System.out.println(num1/num2);
-//            }else{
-//                System.out.println("Invalid Operation");
-//
-//                break;
-//            }
-//            scannerObject.close();
-//
-//
-//
-//
-//
-//        }
-//
-
-
-
-
-
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("Simple Arithmetic Calculator");
